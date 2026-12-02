@@ -20,6 +20,8 @@ mvn spring-boot:run
 <-->
 ```
 
+In the browser of your choice, go to https://localhost:8080
+
 # Project Overview 
 
 Description of Application: Basic Calculator       
