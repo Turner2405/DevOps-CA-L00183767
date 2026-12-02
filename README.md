@@ -38,7 +38,8 @@ The start of the project was created using a previous project i had that i strip
 ## Software Hierarchry 
 <p>Starting tree of the project shown in Figure 1.</p>
 <div align="center">
-<img width="394" height="289" alt="Screenshot 2026-10-07 180853" src="https://github.com/user-attachments/assets/c90e9733-b1fe-4619-9c32-d5fdc9d4d579" />
+<img width="504" height="264" alt="image" src="https://github.com/user-attachments/assets/3c68efb1-a24b-4805-8fa4-6c1223665bb6" />
+
 <p>Figure 1: Starting tree and files of the application</p>
 </div>
 
